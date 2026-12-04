@@ -112,3 +112,27 @@ GitHub: https://github.com/obulisridharan
 ---
 
 *Developed as a MERN Stack project.*
+
+
+## 📸 Application Screenshots
+
+### Home Page
+![Home Page](screenshots/Home%20page.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/Admin%20page.png)
+
+### Student Dashboard
+![Student Dashboard](screenshots/Student%20Dashboard.png)
+
+### Student Courses
+![Student Courses](screenshots/Student%20page.png)
+
+### Instructor Dashboard
+![Instructor Dashboard](screenshots/Instructor%20page.png)
+
+### Course Creation
+![Course Creation](screenshots/course%20creation%20page.png)
+
+### Course Learning
+![Course Learning](screenshots/course%20page.png)
